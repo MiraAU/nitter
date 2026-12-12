@@ -35,3 +35,6 @@ body {
 
     --profile_stat: var(--fg_dark);
 }
+nav a[href*="liberapay.com"] {
+  display: none !important;
+}
